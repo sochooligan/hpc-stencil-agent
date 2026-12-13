@@ -1,0 +1,13 @@
+Copyright (c) 2026 Alibaba Group Holding Limited
+
+All rights reserved.
+
+This software and its accompanying data were independently developed for an
+internal optimization benchmark. Use is limited to Qwen post-training and
+internal evaluation. No warranty of any kind is provided; the software is
+supplied "as is", without even the implied warranty of merchantability or
+fitness for a particular purpose.
+
+No third-party source code, data, or model weights are included in this
+package. Any third-party license notices, if applicable, are kept in the
+private verifier-side package and are not part of the agent-visible package.

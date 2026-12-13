@@ -1,0 +1,14 @@
+# build output
+/build/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# object files and local outputs
+*.o
+*.out
+result.bin
+
+# editor / OS noise
+.DS_Store

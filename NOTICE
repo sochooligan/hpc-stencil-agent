@@ -1,0 +1,12 @@
+NOTICE
+
+Self-developed portions
+-----------------------
+Copyright (c) 2026 Alibaba Group Holding Limited. All rights reserved.
+Use is limited to Qwen post-training and internal evaluation. See LICENSE.
+
+Third-party components
+----------------------
+No third-party source code, data, or model weights are included in this
+package. Any third-party license notices, if applicable, are kept in the
+private verifier-side package and are not part of the agent-visible package.
